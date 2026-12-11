@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "path": "module_1_6_1_esp_ard_adc" },
+    { "path": "module_1_6_homework_1" }
+  ],
+  "settings": {
+    "platformio-ide.activateProjectOnTextEditorChange": true
+  }
+}
